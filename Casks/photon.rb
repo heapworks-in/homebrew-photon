@@ -1,7 +1,7 @@
-# photon: Homebrew cask template; the release workflow fills 0.1.19-alpha.1 and 74593b495e3711eec542525d3b7b1df8e3b5d65604b809b79dea67f3732ca02c.
+# photon: Homebrew cask template; the release workflow fills 0.1.20-alpha.1 and 5b8f70adb37552ccb7bcea7098537671f57b001ccf2417a57a43cb8c6fb7d6cc.
 cask "photon" do
-  version "0.1.19-alpha.1"
-  sha256 "74593b495e3711eec542525d3b7b1df8e3b5d65604b809b79dea67f3732ca02c"
+  version "0.1.20-alpha.1"
+  sha256 "5b8f70adb37552ccb7bcea7098537671f57b001ccf2417a57a43cb8c6fb7d6cc"
 
   url "https://github.com/heapworks-in/photon/releases/download/photon-v#{version}/Photon-aarch64.dmg"
   name "Photon"
